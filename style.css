@@ -203,6 +203,7 @@ body {
   letter-spacing: 0.3px;
   position: relative;
   overflow: hidden;
+  text-align: center;
 }
 
 .cta-btn::after {
